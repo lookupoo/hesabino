@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جزوه جامع جلسه سوم: هزینه‌ها و حقوق و دستمزد | حسابینو</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  /* ================= متغیرهای تم روشن ================= */
+  :root {
+    --green: #258442;
+    --green-light: #48B865;
+    --green-soft: rgba(37, 132, 66, 0.08);
+    --navy: #143659;
+    --navy-dark: #091B30;
+    --dark: #13161C;
+    --bg: #F4F7F9;
+    --card: #FFFFFF;
+    --text: #1E2A3A;
+    --text-light: #5A6B7E;
+    --border: #E2E8F0;
+    --gold: #F9A54B;
+    --red: #ee3239;
+    --shadow-sm: 0 2px 8px rgba(19, 22, 28, 0.04);
+    --shadow-md: 0 8px 24px rgba(19, 22, 28, 0.08);
+    --shadow-lg: 0 16px 40px rgba(19, 22, 28, 0.12);
+    
+    --callout-info-bg: #F0F7F4;
+    --callout-warning-bg: #FFF8F0;
+    --callout-danger-bg: #FFF0F0;
+    --table-hover: #fafafa;
+    --header-bg: rgba(255, 255, 255, 0.95);
+  }
+
+  /* ================= متغیرهای تم تیره ================= */
+  body.dark-mode {
+    --bg: #0F141A;
+    --card: #1A222C;
+    --text: #D1D5DB;
+    --text-light: #9CA3AF;
+    --border: #2D3748;
+    --navy: #48B865;
+    --dark: #F3F4F6;
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.6);
+    
+    --callout-info-bg: rgba(37, 132, 66, 0.15);
+    --callout-warning-bg: rgba(249, 165, 75, 0.15);
+    --callout-danger-bg: rgba(238, 50, 57, 0.15);
+    --table-hover: #222B36;
+    --header-bg: rgba(26, 34, 44, 0.95);
+    --green-soft: rgba(72, 184, 101, 0.15);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 2;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.4s ease, color 0.4s ease;
+  }
+
+  .container { width: 100%; max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+  /* ================= هدر ================= */
+  header {
+    background: var(--header-bg);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: background 0.4s ease, border-color 0.4s ease;
+  }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; }
+  .brand {
+    display: flex; align-items: center; gap: 10px;
+    color: var(--dark); text-decoration: none;
+    font-weight: 800; font-size: 1.2rem;
+    transition: color 0.4s ease;
+  }
+  .header-actions { display: flex; align-items: center; gap: 12px; }
+  .back-link {
+    color: var(--text-light); text-decoration: none;
+    font-size: 0.9rem; font-weight: 600;
+    display: flex; align-items: center; gap: 6px;
+    transition: 0.3s;
+    padding: 6px 12px; border-radius: 8px; background: var(--bg);
+  }
+  .back-link:hover { color: var(--green); background: var(--green-soft); }
+
+  .theme-btn {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: var(--text-light);
+    width: 38px; height: 38px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: all 0.3s ease;
+  }
+  .theme-btn:hover { color: var(--green); border-color: var(--green); background: var(--green-soft); }
+  .theme-btn svg { width: 20px; height: 20px; }
+
+  /* ================= کاور جلسه ================= */
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--dark) 100%);
+    color: #fff; padding: 60px 0; text-align: center;
+    border-bottom: 6px solid var(--green);
+    transition: background 0.4s ease;
+  }
+  body.dark-mode .hero { background: linear-gradient(135deg, #091B30 0%, #000000 100%); }
+  
+  .hero-badge {
+    background: rgba(255,255,255,0.1); color: var(--gold);
+    padding: 6px 16px; border-radius: 50px;
+    font-size: 0.85rem; font-weight: 700;
+    margin-bottom: 20px; display: inline-block;
+    border: 1px solid rgba(249, 165, 75, 0.3);
+  }
+  .hero h1 { font-size: 2rem; font-weight: 900; margin-bottom: 16px; line-height: 1.5; }
+  .hero p { color: rgba(255,255,255,0.8); font-size: 1.1rem; max-width: 700px; margin: 0 auto; }
+
+  /* ================= محتوای اصلی ================= */
+  .article-content { margin-top: 40px; margin-bottom: 60px; }
+
+  /* ================= باکس‌های کشویی ================= */
+  .accordion {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    margin-bottom: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease, background-color 0.4s ease, border-color 0.4s ease;
+  }
+  .accordion:hover { box-shadow: var(--shadow-md); border-color: rgba(37, 132, 66, 0.3); }
+
+  .accordion-header {
+    width: 100%; padding: 20px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+    background: none; border: none; cursor: pointer;
+    font-family: inherit; font-size: 1.15rem; font-weight: 800;
+    color: var(--navy); text-align: right;
+    transition: background 0.3s ease, color 0.4s ease;
+  }
+  body.dark-mode .accordion-header { color: var(--text); }
+  .accordion-header:hover { background: var(--table-hover); }
+
+  .header-title-wrapper { display: flex; align-items: center; gap: 12px; }
+  .header-icon { width: 24px; height: 24px; color: var(--green); flex-shrink: 0; }
+
+  .accordion-icon {
+    width: 24px; height: 24px; color: var(--text-light);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .accordion.active .accordion-icon { transform: rotate(180deg); color: var(--green); }
+  .accordion.active .accordion-header { border-bottom: 1px solid var(--border); background: var(--table-hover); }
+
+  .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+  .accordion-inner { padding: 24px; }
+
+  /* ================= متون ================= */
+  p { margin-bottom: 16px; color: var(--text); text-align: justify; transition: color 0.4s ease; }
+  p:last-child { margin-bottom: 0; }
+
+  ul, ol { margin: 0 0 16px 24px; color: var(--text); }
+  li { margin-bottom: 8px; padding-right: 4px; }
+  li strong { color: var(--dark); font-weight: 700; transition: color 0.4s ease; }
+
+  h4 { margin: 20px 0 10px; color: var(--navy); font-size: 1.1rem; font-weight: 800; }
+  body.dark-mode h4 { color: var(--text); }
+
+  /* ================= Callouts ================= */
+  .callout {
+    padding: 20px; border-radius: 12px; margin: 20px 0;
+    border-right: 4px solid; transition: background-color 0.4s ease;
+  }
+  .callout-title { font-weight: 800; font-size: 1rem; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+  .callout p { margin-bottom: 0; font-size: 0.95rem; }
+
+  .callout.info { border-color: var(--green); background: var(--callout-info-bg); }
+  .callout.info .callout-title { color: var(--green); }
+  .callout.warning { border-color: var(--gold); background: var(--callout-warning-bg); }
+  .callout.warning .callout-title { color: var(--gold); }
+  .callout.danger { border-color: var(--red); background: var(--callout-danger-bg); }
+  .callout.danger .callout-title { color: var(--red); }
+
+  /* ================= جداول ================= */
+  .table-responsive { overflow-x: auto; margin: 16px 0; }
+  table { width: 100%; border-collapse: collapse; text-align: right; font-size: 0.95rem; }
+  th, td { padding: 14px; border-bottom: 1px solid var(--border); transition: border-color 0.4s ease; }
+  th { background: var(--bg); color: var(--navy); font-weight: 800; transition: background-color 0.4s ease, color 0.4s ease; }
+  tr:hover { background: var(--table-hover); }
+  td { color: var(--text); }
+
+  /* جدول سند حسابداری */
+  .journal-table th:nth-child(1), .journal-table td:nth-child(1) { text-align: center; width: 30%; }
+  .journal-table th:nth-child(2), .journal-table td:nth-child(2) { text-align: center; width: 25%; }
+  .journal-table th:nth-child(3), .journal-table td:nth-child(3) { text-align: right; }
+
+  /* ================= گریدها ================= */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
+  .grid-box {
+    background: var(--bg); padding: 20px; border-radius: 12px;
+    border: 1px solid var(--border);
+    transition: background-color 0.4s ease, border-color 0.4s ease;
+  }
+  .grid-box h4 { margin-top: 0; margin-bottom: 8px; color: var(--navy); font-size: 1.05rem; display: flex; align-items: center; gap: 6px; }
+  body.dark-mode .grid-box h4 { color: var(--text); }
+  .grid-box p { margin: 0; font-size: 0.95rem; text-align: right; }
+  .grid-box ul { margin: 10px 0 0 16px; font-size: 0.95rem; }
+
+  /* قانون T */
+  .t-account {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 2px solid var(--navy);
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px 0;
+    background: var(--card);
+  }
+  .t-account-header {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 12px;
+    background: var(--navy);
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.1rem;
+  }
+  .t-account-side {
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1rem;
+  }
+  .t-account-side.debit {
+    border-left: 2px solid var(--navy);
+    color: var(--green);
+  }
+  .t-account-side.credit {
+    color: var(--red);
+  }
+  .t-account-side small {
+    display: block;
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: var(--text-light);
+    margin-top: 6px;
+  }
+
+  /* ================= چک‌لیست ================= */
+  .checklist { list-style: none; margin: 0; padding: 0; }
+  .checklist li {
+    display: flex; align-items: flex-start; gap: 12px;
+    margin-bottom: 16px; font-weight: 600; color: var(--text);
+  }
+  .checklist li svg { width: 20px; height: 20px; color: var(--green); flex-shrink: 0; margin-top: 4px; }
+  .checklist li div { flex: 1; }
+  .checklist li p { margin: 4px 0 0; font-weight: 400; font-size: 0.92rem; color: var(--text-light); }
+
+  /* ================= فوتر ================= */
+  footer {
+    text-align: center; padding: 40px 20px;
+    background: #13161C; color: rgba(255,255,255,0.6);
+    font-size: 0.9rem;
+  }
+  .footer-brand { color: #fff; font-weight: 800; font-size: 1.2rem; margin-bottom: 10px; display: block; }
+  .footer-links {
+    margin-top: 16px;
+    display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;
+  }
+  .footer-links a {
+    color: var(--green-light); text-decoration: none;
+    font-weight: 600; transition: 0.3s;
+  }
+  .footer-links a:hover { color: #fff; }
+
+  /* ================= واکنش‌گرا ================= */
+  @media (max-width: 768px) {
+    .container { padding: 0 16px; }
+    .hero { padding: 40px 0; }
+    .hero h1 { font-size: 1.6rem; }
+    .grid-2 { grid-template-columns: 1fr; }
+    .accordion-header { padding: 16px; font-size: 1.05rem; }
+    .accordion-inner { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- هدر -->
+<header>
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <svg width="40" height="34" viewBox="0 0 320 250">
+        <defs>
+          <path id="t" d="M 0,-45 C 12.2,-45 19.5,-37.8 27.2,-30 L 44.5,-12.7 C 47,-10.2 47,-6.2 44.5,-3.7 L 3.8,37 C 1.7,39.1 -1.7,39.1 -3.8,37 L -44.5,-3.7 C -47,-6.2 -47,-10.2 -44.5,-12.7 L -27.2,-30 C -19.5,-37.8 -12.2,-45 0,-45 Z"/>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262B35"/><stop offset="1" stop-color="#13161C"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#48B865"/><stop offset="1" stop-color="#258442"/></linearGradient>
+          <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#143659"/><stop offset="1" stop-color="#091B30"/></linearGradient>
+        </defs>
+        <g transform="translate(160,110)">
+          <g transform="translate(0,-47)"><use href="#t" fill="url(#g1)"/><path d="M0,-12.5V6.5M-9.5,-3H9.5" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/></g>
+          <g transform="translate(-47,0) rotate(-90)"><use href="#t" fill="url(#g2)"/></g>
+          <g transform="translate(-50,0)"><path d="M-7,-7L7,7M7,-7L-7,7" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/></g>
+          <g transform="translate(47,0) rotate(90)"><use href="#t" fill="url(#g3)"/></g>
+          <g transform="translate(50,0)"><path d="M-9.5,0H9.5" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/><circle cx="0" cy="-8.5" r="2.6" fill="#fff"/><circle cx="0" cy="8.5" r="2.6" fill="#fff"/></g>
+        </g>
+      </svg>
+      حسابینو
+    </a>
+    <div class="header-actions">
+      <button class="theme-btn" id="themeToggle" aria-label="تغییر تم">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path id="moonPath" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+      <a href="index.html" class="back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        بازگشت
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- کاور -->
+<section class="hero">
+  <div class="container">
+    <span class="hero-badge">جلسه سوم دوره</span>
+    <h1>راهنمای جامع ثبت هزینه‌ها و حقوق و دستمزد</h1>
+    <p>از مفاهیم پایه تا ثبت تخصصی در نرم‌افزار هلو (ویژه کارآموزان)</p>
+  </div>
+</section>
+
+<!-- محتوای باکس‌های کشویی -->
+<div class="container article-content">
+
+  <!-- بخش ۱ -->
+  <div class="accordion">
+    <button class="accordion-header">
+      <div class="header-title-wrapper">
+        <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        چرا ثبت دقیق هزینه‌ها قلب تپنده حسابداری است؟
+      </div>
+      <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-content">
+      <div class="accordion-inner">
+        <p>یک حسابدار حرفه‌ای، هزینه‌ها را مدیریت می‌کند، نه فقط ثبت! هزینه‌ها فقط خروج پول نیستند!</p>
+        <p>طبق اصول حسابداری، ثبت دقیق و به‌موقع هزینه‌ها و حقوق به مدیران کمک می‌کند تا سود واقعی را محاسبه کنند و از پرداخت مالیات‌های اضافی جلوگیری کنند.</p>
+        <div class="callout info">
+          <div class="callout-title">نکته پویاتراز</div>
+          <p>تئوری حسابداری مثل قطب نماست و نرم‌افزار هلو مثل فرمان ماشین. در این جلسه هر دو را در دست می‌گیرید!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- بخش ۲ -->
+  <div class="accordion">
+    <button class="accordion-header">
+      <div class="header-title-wrapper">
+        <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        ماهیت حساب‌ها به زبان ساده (قانون T)
+      </div>
+      <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-content">
+      <div class="accordion-inner">
+        <p>قبل از باز کردن نرم‌افزار، باید منطق حسابداری را مرور کنیم. در حسابداری، هزینه‌ها همیشه ماهیت بدهکار دارند.</p>
+        
+        <!-- نمایش قانون T -->
+        <div class="t-account">
+          <div class="t-account-header">حساب هزینه‌ها</div>
+          <div class="t-account-side debit">
+            بدهکار (Debit)
+            <small>افزایش هزینه</small>
+          </div>
+          <div class="t-account-side credit">
+            بستانکار (Credit)
+            <small>کاهش هزینه</small>
+          </div>
+        </div>
+
+        <div class="callout info">
+          <div class="callout-title">نکته آموزشی</div>
+          <p>وقتی شرکتی هزینه حقوق، هزینه اجاره یا کمیسیون پرداخت می‌کند، حساب هزینه مربوطه <strong>بدهکار</strong> و حساب پرداخت‌کننده (مثلاً صندوق یا بانک) <strong>بستانکار</strong> می‌شود.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- بخش ۳ -->
+  <div class="accordion">
+    <button class="accordion-header">
+      <div class="header-title-wrapper">
+        <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        دقت کنید: مساعده با هزینه حقوق تفاوت دارد! (قسمت ۲۳-۲۵)
+      </div>
+      <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-content">
+      <div class="accordion-inner">
+        <div class="grid-2">
+          <div class="grid-box" style="border-right: 4px solid var(--gold);">
+            <h4>مساعده کارکنان</h4>
+            <p>پولی که پیش از موعد مقرر به پرسنل داده می‌شود.</p>
+            <ul>
+              <li>این یک <strong>دارایی</strong> (طلب شرکت از کارمند) است، نه یک هزینه!</li>
+              <li>در یک سند مجزا به عنوان طلب ثبت می‌شود.</li>
+            </ul>
+          </div>
+          <div class="grid-box" style="border-right: 4px solid var(--green);">
+            <h4>هزینه حقوق و دستمزد</h4>
+            <p>مبلغ نهایی حقوق پس از کسر بیمه، مالیات و مساعده‌ها.</p>
+            <ul>
+              <li>این یک <strong>هزینه قطعی</strong> برای کسب‌وکار است (ماهیت بدهکار).</li>
+              <li>در سند حقوق در پایان ماه ثبت می‌شود.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout warning">
+          <div class="callout-title">نکته نرم‌افزاری</div>
+          <p>در نرم‌افزار هلو، این دو مورد باید در اسناد کاملاً مجزا و با کدهای متفاوت ثبت شوند.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- بخش ۴ -->
+  <div class="accordion">
+    <button class="accordion-header">
+      <div class="header-title-wrapper">
+        <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        چرا این جلسه سرنوشت‌ساز است؟
+      </div>
+      <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-content">
+      <div class="accordion-inner">
+        <ul>
+          <li><strong>شریان حیاتی کسب‌وکار:</strong> هیچ شرکتی بدون ثبت دقیق هزینه‌ها و پرداخت منظم حقوق دوام نمی‌آورد.</li>
+          <li><strong>مهارت پول‌ساز:</strong> حسابداری که کدینگ هزینه‌ها و لیست حقوق را به درستی در نرم‌افزار هلو پیاده کند، همیشه در بازار کار خواهان دارد.</li>
+          <li><strong>جلوگیری از جرایم مالیاتی:</strong> ثبت اشتباه حقوق یا مساعده می‌تواند منجر به جریمه‌های سنگین بیمه و مالیات شود.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- بخش ۵ -->
+  <div class="accordion">
+    <button class="accordion-header">
+      <div class="header-title-wrapper">
+        <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        تابلوی اعلانات دوره هلو (آپدیت جدید)
+      </div>
+      <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-content">
+      <div class="accordion-inner">
+        <div class="callout danger">
+          <div class="callout-title">تغییر موقت پلتفرم کلاس‌ها</div>
+          <p>به دلیل بروزرسانی و ارتقای سایت شرکت پویاتراز، کلاس‌های این جلسه تا اطلاع ثانوی در پیام‌رسان بله برگزار می‌شود. منتظر لینک‌های اختصاصی در کانال باشید.</p>
+        </div>
+
+        <h4>برنامه جامع این جلسه:</h4>
+        <ul>
+          <li>معرفی و تنظیم کدینگ سرفصل هزینه‌ها (قسمت ۲۱-۲۲)</li>
+          <li>ثبت اسناد حقوق، دستمزد، وام و مساعده (قسمت ۲۳-۲۵)</li>
+          <li>ثبت هزینه‌های خاص: کمیسیون واسطه‌ها و اجاره محل (قسمت ۲۶-۲۸)</li>
+          <li>ثبت هزینه‌های واردات کالا و سفارشات خارجی (قسمت ۲۹)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- بخش ۶ -->
+  <div class="accordion">
+    <button class="accordion-header">
+      <div class="header-title-wrapper">
+        <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        انواع هزینه‌ها در کدینگ هلو
+      </div>
+      <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-content">
+      <div class="accordion-inner">
+        <p>در نرم‌افزار هلو، ساختار درختی (کدینگ) اهمیت بالایی دارد. شما با ۴ گروه هزینه اصلی در این جلسه سر و کار دارید:</p>
+        
+        <div class="grid-2">
+          <div class="grid-box">
+            <h4>حقوق و دستمزد</h4>
+            <p>شامل: حقوق پایه، اضافه کار، عیدی.</p>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--text-light);"><strong>اثر:</strong> ارتباط مستقیم با لیست بیمه و مالیات.</p>
+          </div>
+          <div class="grid-box">
+            <h4>اجاره محل</h4>
+            <p>شامل: اجاره‌بهای ماهانه دفتر یا انبار.</p>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--text-light);"><strong>اثر:</strong> ثبت منظم به عنوان هزینه‌های عملیاتی.</p>
+          </div>
+          <div class="grid-box">
+            <h4>کمیسیون واسطه‌ها</h4>
+            <p>شامل: حق‌العمل و پورسانت فروش.</p>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--text-light);"><strong>اثر:</strong> کاهش سود ناخالص و افزایش فروش.</p>
+          </div>
+          <div class="grid-box">
+            <h4>واردات کالا</h4>
+            <p>شامل: گمرک، ترخیص و حمل خارجی.</p>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--text-light);"><strong>اثر:</strong> مستقیم روی بهای تمام شده کالا می‌نشیند.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- بخش ۷ -->
+  <div class="accordion">
+    <button class="accordion-header">
+      <div class="header-title-wrapper">
+        <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        زنگ تمرین: ثبت سند کمیسیون (حق‌العمل)
+      </div>
+      <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-content">
+      <div class="accordion-inner">
+        <p>فرض کنید: شرکت شما ۷۰,۰۰۰ ریال کالا فروخته که ۱۰٪ آن متعلق به واسطه (حق‌العمل‌کار) است. شما مبلغ حق‌العمل (۷,۰۰۰ ریال) را پرداخت می‌کنید.</p>
+        
+        <div class="table-responsive">
+          <table class="journal-table">
+            <thead>
+              <tr>
+                <th>شرح حساب</th>
+                <th>بدهکار (ریال)</th>
+                <th>بستانکار (ریال)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>هزینه کمیسیون / حق‌العمل فروش (↑ افزایش هزینه)</td>
+                <td><strong>۷,۰۰۰</strong></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>صندوق / بانک (↓ کاهش دارایی)</td>
+                <td></td>
+                <td><strong>۷,۰۰۰</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout info">
+          <div class="callout-title">ترجمه به زبان هلو</div>
+          <p>در نرم‌افزار، از منوی ثبت سند دستی، حساب معین «هزینه‌های فروش-حق‌العمل» را بدهکار و معین «صندوق» را بستانکار می‌کنیم.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- بخش ۸ -->
+  <div class="accordion">
+    <button class="accordion-header">
+      <div class="header-title-wrapper">
+        <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        چک‌لیست طلایی پیش از ثبت سند
+      </div>
+      <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-content">
+      <div class="accordion-inner">
+        <p>کارآموز عزیز! قبل از فشردن دکمه تأیید سند هزینه‌ها در نرم‌افزار، این ۳ مورد را چک کن:</p>
+        <ul class="checklist">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <strong>تفکیک مساعده از حقوق</strong>
+              <p>آیا مبلغ «مساعده» (پیش دریافت حقوق) یا «وام کارکنان» را به درستی از حقوق ناخالص کسر کرده‌اید؟ (این موارد بدهی پرسنل به شرکت است، نه هزینه!)</p>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <strong>انتخاب سرفصل (معین) دقیق</strong>
+              <p>هزینه پورسانت را در سرفصل کلی «هزینه‌های عمومی» نریزید! در نرم‌افزار هلو، سطح «معین» و «تفصیلی» باید دقیق انتخاب شود.</p>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <strong>مستندات پیوست</strong>
+              <p>آیا فیش‌های پرداختی بانک یا رسید صندوق به عنوان مستندات سند ثبت شده است؟</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- بخش ۹ -->
+  <div class="accordion">
+    <button class="accordion-header">
+      <div class="header-title-wrapper">
+        <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        مسیر پیشرفت شما تکامل یافت
+      </div>
+      <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="accordion-content">
+      <div class="accordion-inner">
+        <ol style="margin: 0 0 16px 24px;">
+          <li><strong>شناخت ماهیت:</strong> فهمیدیم هزینه‌ها همیشه بدهکارند.</li>
+          <li><strong>معماری کدینگ:</strong> یاد گرفتیم سرفصل‌های حقوق، اجاره و واردات را در نرم‌افزار تعریف کنیم.</li>
+          <li><strong>ثبت بی‌نقص:</strong> نحوه ثبت وام، مساعده و دستمزد را در سیستم پیاده کردیم.</li>
+        </ol>
+        <div class="callout info">
+          <p>با گذراندن قسمت‌های ۲۰ تا ۲۹ نرم‌افزار هلو، شما دیگر یک تئوریسین نیستید؛ بلکه یک حسابدار اجرایی و آماده بازار کار هستید.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- فوتر -->
+<footer>
+  <div class="container">
+    <span class="footer-brand">حسابینو</span>
+
+  </div>
+</footer>
+
+<script>
+  // ================= اسکریپت تغییر تم =================
+  const themeToggle = document.getElementById('themeToggle');
+  const themeIcon = document.getElementById('themeIcon');
+  const body = document.body;
+
+  const currentTheme = localStorage.getItem('theme');
+  if (currentTheme === 'dark') {
+    body.classList.add('dark-mode');
+    themeIcon.innerHTML = '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+  }
+
+  themeToggle.addEventListener('click', () => {
+    body.classList.toggle('dark-mode');
+    if (body.classList.contains('dark-mode')) {
+      localStorage.setItem('theme', 'dark');
+      themeIcon.innerHTML = '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+    } else {
+      localStorage.setItem('theme', 'light');
+      themeIcon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+    }
+  });
+
+  // ================= اسکریپت باکس‌های کشویی =================
+  document.addEventListener("DOMContentLoaded", function() {
+    const accordions = document.querySelectorAll('.accordion-header');
+
+    accordions.forEach(header => {
+      header.addEventListener('click', function() {
+        const accordion = this.parentElement;
+        const content = this.nextElementSibling;
+        
+        if (accordion.classList.contains('active')) {
+          content.style.maxHeight = null;
+          accordion.classList.remove('active');
+        } else {
+          document.querySelectorAll('.accordion.active').forEach(activeAcc => {
+            activeAcc.classList.remove('active');
+            activeAcc.querySelector('.accordion-content').style.maxHeight = null;
+          });
+
+          accordion.classList.add('active');
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+      });
+    });
+  });
+</script>
+</body>
+</html>
